@@ -21,7 +21,7 @@ Wraps `scripts/poetry-lock-and-sync-all.sh`. Only **python** stage repositories 
 
 ## Report
 
-One line per repo, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md).
+One line per repo, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md).
 
 ```text
 ml-data      OK   lock + sync

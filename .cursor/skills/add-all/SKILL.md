@@ -69,7 +69,7 @@ Re-run the scan until it is clean or the user explicitly accepts a finding.
 
 ### 5. Report
 
-One line per repo, then a summary line, following [skill-reporting.md](../../docs/skill-reporting.md):
+One line per repo, then a summary line, following [skill-reporting.md](../../../docs/skill-reporting.md):
 
 ```text
 ml-data    STAGED     4 paths

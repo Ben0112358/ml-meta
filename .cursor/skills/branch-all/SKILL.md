@@ -19,7 +19,7 @@ disable-model-invocation: true
 
 ## Report
 
-One line per repo, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md).
+One line per repo, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md).
 
 ```text
 ml-data       OK      created

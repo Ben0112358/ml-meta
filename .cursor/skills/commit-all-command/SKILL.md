@@ -55,7 +55,7 @@ After the single command block, list repos that have unstaged changes or nothing
 
 ### 5. Cross-repo note
 
-When several repos appear in the chain, state merge order from [docs/architecture.md](../../docs/architecture.md) (same as commit order in the string), then point to `/push-all-command` and `/pr-desc-all`.
+When several repos appear in the chain, state merge order from [docs/architecture.md](../../../docs/architecture.md) (same as commit order in the string), then point to `/push-all-command` and `/pr-desc-all`.
 
 ## Output rules
 

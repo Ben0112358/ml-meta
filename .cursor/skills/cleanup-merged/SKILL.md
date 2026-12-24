@@ -43,7 +43,7 @@ Recommended order: `/checkout-main-all` → `/pull-all` → `/cleanup-merged` (r
 
 ## Report
 
-One line per repo, with its branches indented beneath, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md). Do not paste the raw script output.
+One line per repo, with its branches indented beneath, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md). Do not paste the raw script output.
 
 ```text
 ml-data      OK              was on main

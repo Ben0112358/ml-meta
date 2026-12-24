@@ -17,7 +17,7 @@ disable-model-invocation: true
 
 ## Report
 
-One line per repo, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md). Do not paste the raw script output.
+One line per repo, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md). Do not paste the raw script output.
 
 ```text
 ml-data    OK         main, clean

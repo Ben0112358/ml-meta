@@ -19,7 +19,7 @@ disable-model-invocation: true
 
 ## Report
 
-One line per repo covering both lint and test, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md). Do not paste raw pytest or flake8 output unless a failure needs it.
+One line per repo covering both lint and test, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md). Do not paste raw pytest or flake8 output unless a failure needs it.
 
 ```text
 ml-data       OK          lint ok, 2 tests passed
