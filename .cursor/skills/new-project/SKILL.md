@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## Instructions
 
-1. Read [docs/new-project.md](../../docs/new-project.md).
+1. Read [docs/new-project.md](../../../docs/new-project.md).
 2. Confirm `<project_name>` with the user if not provided (snake_case, lowercase).
 3. Preview when unsure:
    ```bash
@@ -31,7 +31,7 @@ Do not commit or push unless the user explicitly asks.
 
 ## Report
 
-One line per repo scaffolded, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md).
+One line per repo scaffolded, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md).
 
 ```text
 ml-data       OK     src/ml_data/<project>/ + Dockerfile + compose

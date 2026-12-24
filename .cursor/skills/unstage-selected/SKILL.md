@@ -64,7 +64,7 @@ cd "$ML_HOMELAB_ROOT/ml-meta"
 bash scripts/scan-staged.sh
 ```
 
-Report one line per repo, then a summary line. See [skill-reporting.md](../../docs/skill-reporting.md).
+Report one line per repo, then a summary line. See [skill-reporting.md](../../../docs/skill-reporting.md).
 
 ```text
 ml-data   UNSTAGED   2 paths (data.csv, src/tmp.py)

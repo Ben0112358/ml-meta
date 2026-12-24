@@ -27,7 +27,7 @@ Wraps `scripts/ml.sh`. `ml cd` and the `cd` after `ml open` only work in an inte
 
 ## Report
 
-One short line per repository, then a summary line, when more than one repo is involved. See [skill-reporting.md](../../docs/skill-reporting.md). Do not paste raw script output. For `term`, the script's single report line is the result. For `open`, report the folder list and whether Cursor was launched. For `status`, use the `/status-all` report shape.
+One short line per repository, then a summary line, when more than one repo is involved. See [skill-reporting.md](../../../docs/skill-reporting.md). Do not paste raw script output. For `term`, the script's single report line is the result. For `open`, report the folder list and whether Cursor was launched. For `status`, use the `/status-all` report shape.
 
 ```text
 ml-data    OK       term config, ~/venvs/ml_data_3_13
